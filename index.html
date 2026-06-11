@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelWorld, agencia de viajes y turismo con destinos, paquetes, reservas y asesoría personalizada.">
+  <title>TravelWorld - Agencia de Viajes y Turismo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#inicio" class="logo" aria-label="TravelWorld inicio">
+        <span class="logo-mark">TW</span>
+        <span>TravelWorld</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#paquetes">Paquetes</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Cambiar modo oscuro">
+        <span class="sun">☀</span>
+        <span class="moon">●</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-reveal" aria-labelledby="hero-title">
+      <div class="hero-slider" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('images/destino1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/destino2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/destino3.jpg');"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Viajes diseñados para recordar</p>
+        <h1 id="hero-title">Descubre el mundo con TravelWorld</h1>
+        <p>Reserva experiencias únicas, seguras y personalizadas con una agencia que convierte tus planes en recuerdos inolvidables.</p>
+        <div class="hero-actions">
+          <a href="#reservacion" class="btn btn-primary">Reservar Ahora</a>
+          <a href="#destinos" class="btn btn-secondary">Explorar Destinos</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Indicadores de confianza">
+        <article>
+          <strong>120+</strong>
+          <span>Destinos</span>
+        </article>
+        <article>
+          <strong>18k</strong>
+          <span>Viajeros felices</span>
+        </article>
+        <article>
+          <strong>24/7</strong>
+          <span>Asistencia</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section search-section section-reveal" aria-labelledby="search-title">
+      <div class="section-heading compact">
+        <p class="eyebrow">Encuentra tu próxima aventura</p>
+        <h2 id="search-title">Buscador de destinos</h2>
+      </div>
+      <div class="search-box">
+        <input type="search" id="destinationSearch" placeholder="Buscar París, Bali, Cancún..." aria-label="Buscar destinos">
+        <span class="search-icon">⌕</span>
+      </div>
+      <p class="search-count" id="searchCount" aria-live="polite"></p>
+    </section>
+
+    <section class="section section-reveal" id="destinos" aria-labelledby="destinos-title">
+      <div class="section-heading">
+        <p class="eyebrow">Destinos populares</p>
+        <h2 id="destinos-title">Lugares favoritos para viajar en 2026</h2>
+        <p>Seleccionamos experiencias con excelente conectividad, cultura, paisajes y opciones para cada presupuesto.</p>
+      </div>
+
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-name="París Francia" data-description="Arte, moda, gastronomía y noches románticas frente a la Torre Eiffel.">
+          <img src="images/destino1.jpg" alt="Vista turística de París">
+          <div class="card-body">
+            <span class="tag">Europa</span>
+            <h3>París</h3>
+            <p>Arte, moda, gastronomía y noches románticas frente a la Torre Eiffel.</p>
+            <div class="card-footer">
+              <strong>Desde $1,250</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Bali Indonesia" data-description="Playas, templos, naturaleza tropical y retiros de bienestar.">
+          <img src="images/destino2.jpg" alt="Playa tropical en Bali">
+          <div class="card-body">
+            <span class="tag">Asia</span>
+            <h3>Bali</h3>
+            <p>Playas, templos, naturaleza tropical y retiros de bienestar.</p>
+            <div class="card-footer">
+              <strong>Desde $1,480</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Nueva York Estados Unidos" data-description="Rascacielos, Broadway, compras, museos y energía urbana sin pausa.">
+          <img src="images/destino3.jpg" alt="Rascacielos de Nueva York">
+          <div class="card-body">
+            <span class="tag">América</span>
+            <h3>Nueva York</h3>
+            <p>Rascacielos, Broadway, compras, museos y energía urbana sin pausa.</p>
+            <div class="card-footer">
+              <strong>Desde $920</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Roma Italia" data-description="Historia antigua, plazas, cocina italiana y monumentos legendarios.">
+          <img src="images/destino4.jpg" alt="Arquitectura histórica en Roma">
+          <div class="card-body">
+            <span class="tag">Europa</span>
+            <h3>Roma</h3>
+            <p>Historia antigua, plazas, cocina italiana y monumentos legendarios.</p>
+            <div class="card-footer">
+              <strong>Desde $1,100</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Londres Inglaterra" data-description="Museos, cultura real, mercados, teatros y barrios con mucho carácter.">
+          <img src="images/destino1.jpg" alt="Ciudad europea iluminada">
+          <div class="card-body">
+            <span class="tag">Europa</span>
+            <h3>Londres</h3>
+            <p>Museos, cultura real, mercados, teatros y barrios con mucho carácter.</p>
+            <div class="card-footer">
+              <strong>Desde $1,180</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Tokio Japón" data-description="Tecnología, tradición, templos, gastronomía y una ciudad futurista.">
+          <img src="images/destino2.jpg" alt="Paisaje turístico asiático">
+          <div class="card-body">
+            <span class="tag">Asia</span>
+            <h3>Tokio</h3>
+            <p>Tecnología, tradición, templos, gastronomía y una ciudad futurista.</p>
+            <div class="card-footer">
+              <strong>Desde $1,690</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Cancún México" data-description="Caribe, resorts, cenotes, vida nocturna y playas de arena blanca.">
+          <img src="images/destino3.jpg" alt="Costa turística soleada">
+          <div class="card-body">
+            <span class="tag">Caribe</span>
+            <h3>Cancún</h3>
+            <p>Caribe, resorts, cenotes, vida nocturna y playas de arena blanca.</p>
+            <div class="card-footer">
+              <strong>Desde $780</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="destination-card" data-name="Machu Picchu Perú" data-description="Montañas, cultura inca, rutas escénicas y una maravilla del mundo.">
+          <img src="images/destino4.jpg" alt="Paisaje de montaña histórico">
+          <div class="card-body">
+            <span class="tag">Sudamérica</span>
+            <h3>Machu Picchu</h3>
+            <p>Montañas, cultura inca, rutas escénicas y una maravilla del mundo.</p>
+            <div class="card-footer">
+              <strong>Desde $860</strong>
+              <button class="btn-small" type="button">Ver Más</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section band section-reveal" id="servicios" aria-labelledby="servicios-title">
+      <div class="section-heading">
+        <p class="eyebrow">Servicios</p>
+        <h2 id="servicios-title">Todo lo que necesitas en un solo lugar</h2>
+      </div>
+      <div class="service-grid">
+        <article><span>✈</span><h3>Reservación de vuelos</h3><p>Comparamos rutas, horarios y tarifas para conseguir el viaje ideal.</p></article>
+        <article><span>▣</span><h3>Hoteles</h3><p>Alojamientos verificados para negocios, familias, parejas y grupos.</p></article>
+        <article><span>⌖</span><h3>Tours guiados</h3><p>Experiencias locales con guías profesionales y rutas seguras.</p></article>
+        <article><span>↔</span><h3>Transporte turístico</h3><p>Traslados privados, buses ejecutivos y movilidad dentro del destino.</p></article>
+        <article><span>✓</span><h3>Seguro de viaje</h3><p>Protección médica, asistencia y respaldo ante imprevistos.</p></article>
+        <article><span>☎</span><h3>Atención 24/7</h3><p>Soporte antes, durante y después de cada experiencia.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-reveal" id="paquetes" aria-labelledby="paquetes-title">
+      <div class="section-heading">
+        <p class="eyebrow">Paquetes turísticos</p>
+        <h2 id="paquetes-title">Elige el plan perfecto para viajar</h2>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <h3>Económico</h3>
+          <p class="price">$599</p>
+          <span>4 días / 3 noches</span>
+          <ul>
+            <li>Hotel 3 estrellas</li>
+            <li>Desayuno incluido</li>
+            <li>Tour de ciudad</li>
+            <li>Asistencia digital</li>
+          </ul>
+          <a href="#reservacion" class="btn btn-outline">Reservar</a>
+        </article>
+        <article class="package-card featured">
+          <div class="popular">Más vendido</div>
+          <h3>Familiar</h3>
+          <p class="price">$1,299</p>
+          <span>6 días / 5 noches</span>
+          <ul>
+            <li>Hotel familiar</li>
+            <li>Vuelos incluidos</li>
+            <li>Actividades para niños</li>
+            <li>Transporte privado</li>
+          </ul>
+          <a href="#reservacion" class="btn btn-primary">Reservar</a>
+        </article>
+        <article class="package-card">
+          <h3>Premium</h3>
+          <p class="price">$2,450</p>
+          <span>8 días / 7 noches</span>
+          <ul>
+            <li>Hotel 5 estrellas</li>
+            <li>Experiencias exclusivas</li>
+            <li>Seguro completo</li>
+            <li>Concierge personal</li>
+          </ul>
+          <a href="#reservacion" class="btn btn-outline">Reservar</a>
+        </article>
+        <article class="package-card">
+          <h3>Luna de Miel</h3>
+          <p class="price">$1,890</p>
+          <span>7 días / 6 noches</span>
+          <ul>
+            <li>Suite romántica</li>
+            <li>Cena especial</li>
+            <li>Spa para pareja</li>
+            <li>Sesión fotográfica</li>
+          </ul>
+          <a href="#reservacion" class="btn btn-outline">Reservar</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section section-reveal" aria-labelledby="galeria-title">
+      <div class="section-heading">
+        <p class="eyebrow">Galería</p>
+        <h2 id="galeria-title">Momentos que inspiran nuevos viajes</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item" type="button"><img src="images/destino1.jpg" alt="Ciudad europea al atardecer"></button>
+        <button class="gallery-item" type="button"><img src="images/destino2.jpg" alt="Playa tropical con palmeras"></button>
+        <button class="gallery-item" type="button"><img src="images/destino3.jpg" alt="Horizonte urbano moderno"></button>
+        <button class="gallery-item" type="button"><img src="images/destino4.jpg" alt="Arquitectura histórica de viaje"></button>
+      </div>
+    </section>
+
+    <section class="section band section-reveal" aria-labelledby="testimonios-title">
+      <div class="section-heading">
+        <p class="eyebrow">Testimonios</p>
+        <h2 id="testimonios-title">Clientes que viajaron con confianza</h2>
+      </div>
+      <div class="testimonial-carousel">
+        <button class="carousel-btn prev" type="button" aria-label="Testimonio anterior">‹</button>
+        <div class="testimonial-track">
+          <article class="testimonial active">
+            <p>"TravelWorld organizó nuestro viaje familiar sin complicaciones. Todo fue puntual, claro y muy bien coordinado."</p>
+            <h3>María González</h3>
+            <span>Viaje a Cancún</span>
+          </article>
+          <article class="testimonial">
+            <p>"La atención fue excelente desde la primera llamada. El paquete premium superó nuestras expectativas."</p>
+            <h3>Carlos Mendoza</h3>
+            <span>Viaje a París</span>
+          </article>
+          <article class="testimonial">
+            <p>"Nos ayudaron a elegir hoteles, tours y fechas. Sentimos acompañamiento real durante todo el viaje."</p>
+            <h3>Andrea López</h3>
+            <span>Viaje a Bali</span>
+          </article>
+        </div>
+        <button class="carousel-btn next" type="button" aria-label="Siguiente testimonio">›</button>
+      </div>
+    </section>
+
+    <section class="section about-section section-reveal" id="nosotros" aria-labelledby="nosotros-title">
+      <div class="about-content">
+        <div>
+          <p class="eyebrow">Acerca de nosotros</p>
+          <h2 id="nosotros-title">Creamos viajes seguros, humanos y memorables</h2>
+          <p>TravelWorld nació con la idea de simplificar la forma en que las personas descubren el mundo. Combinamos asesoría experta, tecnología y alianzas globales para diseñar experiencias responsables y personalizadas.</p>
+        </div>
+        <div class="about-grid">
+          <article><h3>Historia</h3><p>Más de una década conectando viajeros con destinos extraordinarios.</p></article>
+          <article><h3>Misión</h3><p>Facilitar viajes confiables que se adapten al estilo y presupuesto de cada cliente.</p></article>
+          <article><h3>Visión</h3><p>Ser la agencia latinoamericana líder en turismo personalizado y sostenible.</p></article>
+          <article><h3>Valores</h3><p>Confianza, transparencia, innovación, servicio y respeto cultural.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reservation-section section-reveal" id="reservacion" aria-labelledby="reservacion-title">
+      <div class="section-heading">
+        <p class="eyebrow">Formulario de reservación</p>
+        <h2 id="reservacion-title">Planifica tu próximo viaje</h2>
+      </div>
+      <form class="reservation-form" id="reservationForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <small></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <small></small>
+        </div>
+        <div class="form-group">
+          <label for="phone">Teléfono</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+          <small></small>
+        </div>
+        <div class="form-group">
+          <label for="destination">Destino</label>
+          <select id="destination" name="destination">
+            <option value="">Selecciona un destino</option>
+            <option>París</option>
+            <option>Bali</option>
+            <option>Nueva York</option>
+            <option>Roma</option>
+            <option>Londres</option>
+            <option>Tokio</option>
+            <option>Cancún</option>
+            <option>Machu Picchu</option>
+          </select>
+          <small></small>
+        </div>
+        <div class="form-group">
+          <label for="date">Fecha de viaje</label>
+          <input type="date" id="date" name="date">
+          <small></small>
+        </div>
+        <div class="form-group">
+          <label for="people">Número de personas</label>
+          <input type="number" id="people" name="people" min="1" max="20">
+          <small></small>
+        </div>
+        <div class="form-group full">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Cuéntanos qué tipo de experiencia buscas"></textarea>
+          <small></small>
+        </div>
+        <button class="btn btn-primary full" type="submit">Enviar Reservación</button>
+        <p class="form-success" id="formSuccess" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section contact-section section-reveal" id="contacto" aria-labelledby="contacto-title">
+      <div class="section-heading">
+        <p class="eyebrow">Contacto</p>
+        <h2 id="contacto-title">Hablemos de tu próximo destino</h2>
+      </div>
+      <div class="contact-grid">
+        <article><h3>Dirección</h3><p>Avenida Central, Edificio TravelWorld, Managua, Nicaragua</p></article>
+        <article><h3>Teléfono</h3><p>+505 2222 2026</p></article>
+        <article><h3>Correo electrónico</h3><p>reservas@travelworld.com</p></article>
+        <article><h3>Redes sociales</h3><p>Facebook · Instagram · X · YouTube</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <a href="#inicio" class="logo">
+          <span class="logo-mark">TW</span>
+          <span>TravelWorld</span>
+        </a>
+        <p>Agencia de Viajes y Turismo. Experiencias modernas, seguras y diseñadas para cada viajero.</p>
+      </div>
+      <div>
+        <h3>Enlaces rápidos</h3>
+        <a href="#destinos">Destinos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#reservacion">Reservación</a>
+      </div>
+      <div>
+        <h3>Redes sociales</h3>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 TravelWorld. Todos los derechos reservados.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Vista ampliada de imagen">
+    <button class="lightbox-close" type="button" aria-label="Cerrar galería">×</button>
+    <img src="images/destino1.jpg" alt="">
+  </div>
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
